@@ -35,6 +35,8 @@ Our first question is how to reduce noise and unwanted scale-like patterns in so
 
 A little finger took several rounds of hand-drawn corrections. Its shape finally made sense when we adjusted the edge of the palm and left a sliver of space beside the thumb. Those small discoveries belong here alongside the finished pieces.
 
+[Studio journal 01 · It Started with a Little Finger (in Chinese)](journal/01-the-little-finger.md)
+
 ## Credits and tools
 
 | Contributor or tool | Role |

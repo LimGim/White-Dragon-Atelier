@@ -33,6 +33,8 @@ Open a PNG to save it. If GitHub shows a file page, choose **Download raw file**
 
 The front view sets the reference heights. The wrist sits lower in profile because the arm hangs straight down. In the back view, the train extends past the heels. Use the sole line to judge standing height.
 
+[Studio journal 01 · It Started with a Little Finger (in Chinese)](../../journal/01-the-little-finger.md)
+
 ---
 
 Original design · [ZipZipPipe](https://space.bilibili.com/4168597)　 /　AI-assisted redraw · LimGim　 /　[Sources and usage](../../COPYRIGHT.md#english)

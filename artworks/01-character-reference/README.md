@@ -33,6 +33,8 @@
 
 横线以正面为基准。侧面手臂自然垂下，腕饰略低。背面裙摆拖地，判断站立高度时请参考鞋底线。
 
+[创作札记 01 · 从一根小拇指开始——白龙画室的第一幅作品](../../journal/01-the-little-finger.md)
+
 ---
 
 原设 · [ZipZipPipe](https://space.bilibili.com/4168597)　 /　AI 辅助重绘 · LimGim　 /　[出处与使用说明](../../COPYRIGHT.md)
