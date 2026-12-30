@@ -14,6 +14,8 @@ White Dragon Atelier is a long-term art and research project centered on the Whi
 
 ### 01 · White Dragon Maiden — Character Reference Sheet
 
+[![White Dragon Maiden — Character Reference Sheet · Front, side and back](docs/previews/01-character-reference.webp)](artworks/01-character-reference/README.en.md)
+
 We redrew the front, side and back views, refining the anatomy and matching proportions and colors across the three poses. We kept the original silhouette, silver-white hair and pale violet wings.
 
 | Edition | Details |
@@ -23,7 +25,7 @@ We redrew the front, side and back views, refining the anatomy and matching prop
 | Display sheet | 12288 × 6144 px, upscaled 4× |
 | Collection | Individual views, line art, color studies, palette and alignment guides |
 
-The artwork is complete. Previews and downloads are being prepared.
+**[All 12 files](artworks/01-character-reference/README.en.md)** · [Native PNG](artworks/01-character-reference/colored/三视图上色_原尺寸_V1.0.png?raw=true) · [Line art](artworks/01-character-reference/lineart/三视图_正式线稿_V1.0.png?raw=true) · [Palette](artworks/01-character-reference/palette/三视图上色_参考色板_V1.0.png?raw=true)
 
 ## Research and experiments
 

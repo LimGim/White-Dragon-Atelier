@@ -14,6 +14,8 @@
 
 ### 01 · 白龙娘三视图重置
 
+[![白龙娘三视图重置 · 正面、侧面与背面](docs/previews/01-character-reference.webp)](artworks/01-character-reference/README.md)
+
 *White Dragon Maiden — Character Reference Sheet*
 
 我们重新绘制了正面、侧面与背面视图，修正局部结构，统一人物比例与配色，保留原设的轮廓、银白长发与淡紫龙翼。
@@ -25,7 +27,7 @@
 | 高清展示版 | 12288 × 6144 px，等比放大 4 倍 |
 | 作品内容 | 单幅视图、三视图、线稿、参考色板与比例辅助线 |
 
-作品已定稿，预览与下载文件正在整理中。
+**[作品详情与全部 12 份文件](artworks/01-character-reference/README.md)** · [原尺寸上色](artworks/01-character-reference/colored/三视图上色_原尺寸_V1.0.png?raw=true) · [正式线稿](artworks/01-character-reference/lineart/三视图_正式线稿_V1.0.png?raw=true) · [参考色板](artworks/01-character-reference/palette/三视图上色_参考色板_V1.0.png?raw=true)
 
 ## 研究与实验
 
