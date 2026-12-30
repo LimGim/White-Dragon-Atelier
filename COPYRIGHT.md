@@ -27,11 +27,13 @@ ChatGPT 协助构思、生成图像和审稿。Codex 参与程序化绘制、图
 
 ### 作品使用
 
-本项目遵循署名、非商业使用的要求。原始素材仅列出处，不随作品包分发。本页不为原作或重绘成果授予统一的开放许可。若计划转载、改编或分发，请先核对所涉素材的许可范围。对未明确的用途，请先联系相应权利人。
+LimGim 将《白龙娘三视图重置》V1.0 图稿、线稿、色板、辅助线图及对应预览中有权授权的新增部分，以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可分享。欢迎非商业转载和改编。请保留署名、作品来源和许可链接，注明改动。分享改编成果时请沿用相同或兼容的许可。
 
-建议署名格式（署名本身不代表获得许可）：
+原设与原图仍归 ZipZipPipe 等相应权利人所有，使用时请遵循原作者的署名与非商业要求。本许可不覆盖第三方素材、仓库文字、代码或其他作品。详见 [LICENSE](LICENSE)。
 
-> 白龙娘三视图重置 V1.0 · 原设与原三视图 ZipZipPipe · AI 辅助重绘 LimGim / [White Dragon Atelier](https://github.com/LimGim/White-Dragon-Atelier)
+建议署名格式（如有改动，请补充说明）
+
+> 白龙娘三视图重置 V1.0 · 原设与原三视图 ZipZipPipe · AI 辅助重绘 LimGim / [White Dragon Atelier](https://github.com/LimGim/White-Dragon-Atelier) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 如需更正来源、署名或处理权利问题，请通过仓库 Issues 提供作品名称、相关链接和诉求。请勿在公开讨论中提交私人信息。
 
@@ -45,4 +47,6 @@ ChatGPT 协助构思、生成图像和审稿。Codex 参与程序化绘制、图
 
 LimGim revised the proportions, hands, hair, sleeves, dress details and colors across three views. Deliverables include line art, colored views, alignment guides, a palette, a native-size sheet and a 4× enlargement. ChatGPT assisted with planning, image generation and review. Codex assisted with programmatic drawing, image processing and testing. Selected experiments used PhotoCraft.
 
-We link to the original material without distributing it. This notice grants no blanket license to the source material or redraws. Check the applicable permissions before reposting, adapting or distributing any work. Contact the relevant rights holders if the intended use is unclear. For corrections or rights concerns, please open an issue with the work’s title and relevant links, omitting private information.
+LimGim licenses the new contributions within their control in the V1.0 artwork, line art, palette, guides and preview under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Credit the creators, link to the source and license, indicate changes and share adaptations under the same or a compatible license. Noncommercial use only. The original design, third-party material, text, code and other works are excluded. See [LICENSE](LICENSE).
+
+For corrections or rights concerns, please open an issue with the work’s title and relevant links, omitting private information.
