@@ -15,10 +15,9 @@
 | 来源 | 对应内容 |
 |---|---|
 | [Pixiv《AI娘化》](https://www.pixiv.net/artworks/148186519) | 作者要求使用时标注作者、不可商用。 |
-| [Bilibili《“亿万”身家的她们》](https://www.bilibili.com/video/BV1bARXBYEZz/) | 作者在视频简介中表示愿意分享图片，接受再创作。 |
-| [Bilibili · GPT 娘相关动态](https://www.bilibili.com/opus/1238613841710940181) | 角色参考。原三视图的具体首发页尚待核实。 |
+| [Bilibili · GPT 娘相关动态](https://www.bilibili.com/opus/1238613841710940181) | 角色参考。 |
 
-上述说明中提到的 CC BY-NC-SA 4.0 对应 DeepSeek 鲸鱼娘。我们未据此为 GPT 白龙娘标注同一许可。上述说明也未单独列出 AI 辅助改绘、原图再分发或再许可的条款。
+Pixiv 简介中提到的 CC BY-NC-SA 4.0 对应 DeepSeek 鲸鱼娘。我们未据此为 GPT 白龙娘标注同一许可。Pixiv 简介也未单独列出 AI 辅助改绘、原图再分发或再许可的条款。
 
 ### 本次改动
 
@@ -44,9 +43,9 @@ ChatGPT 协助构思、生成图像和审稿。Codex 参与程序化绘制、图
 
 [ZipZipPipe](https://space.bilibili.com/4168597) created the original character design, illustrations and three-view reference. [LimGim](https://github.com/LimGim) directed the redraw, made hand-drawn corrections and reviewed the final artwork, completed on December 28, 2026. This unofficial, noncommercial fan interpretation has not been reviewed by the original artist.
 
-[Pixiv](https://www.pixiv.net/artworks/148186519) requests credit and prohibits commercial use. The [Bilibili video description](https://www.bilibili.com/video/BV1bARXBYEZz/) welcomes further creative work. See also the [artist’s GPT character post](https://www.bilibili.com/opus/1238613841710940181). The original three-view sheet’s first publication page remains unverified.
+[Pixiv](https://www.pixiv.net/artworks/148186519) requests credit and prohibits commercial use. See also the [artist’s GPT character post](https://www.bilibili.com/opus/1238613841710940181).
 
-The CC BY-NC-SA 4.0 statements in those descriptions concern the DeepSeek whale character. We do not apply them to the GPT character. The statements do not separately address AI-assisted redrawing, redistribution of source images or sublicensing.
+The CC BY-NC-SA 4.0 statement on Pixiv concerns the DeepSeek whale character. We do not apply it to the GPT character. The Pixiv description does not separately address AI-assisted redrawing, redistribution of source images or sublicensing.
 
 LimGim revised the proportions, hands, hair, sleeves, dress details and colors across three views. Deliverables include line art, colored views, alignment guides, a palette, a native-size sheet and a 4× enlargement. ChatGPT assisted with planning, image generation and review. Codex assisted with programmatic drawing, image processing and testing. Selected experiments used PhotoCraft.
 
