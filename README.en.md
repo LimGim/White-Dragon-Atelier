@@ -49,7 +49,7 @@ The original GPT character design and illustrations are by **ZipZipPipe**. Thank
 
 [Bilibili · ZipZipPipe](https://space.bilibili.com/4168597) · [Pixiv · AI娘化](https://www.pixiv.net/artworks/148186519)
 
-This is an unofficial, noncommercial fan project. Rights in the original material remain with their respective holders. We will document sources, modifications and usage terms for each release.
+This is an unofficial, noncommercial fan project. Rights in the original material remain with their respective holders. See [Sources and usage terms](COPYRIGHT.md#english).
 
 ---
 
